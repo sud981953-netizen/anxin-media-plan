@@ -1,0 +1,14 @@
+{
+  "name": "anxin-media-plan",
+  "displayName": "安心定制版自媒体流量➕变现策划全案",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-25",
+  "repository": "https://github.com/sud981953-netizen/anxin-media-plan",
+  "skills": [
+    {
+      "name": "anxin-media-plan",
+      "title": "安心定制版自媒体流量➕变现策划全案",
+      "path": "skills/anxin-media-plan"
+    }
+  ]
+}
